@@ -3,7 +3,7 @@
 
 ✅ Documentação
 - [Requisitos]()
-- [Termo de abertura do projeto](https://github.com/SaviorsServices/ComunityService/wiki/%E2%9C%85Termo-de-Abertura-do-Projeto)
+- [Termo de abertura do projeto](https://github.com/SaviorsServices/ComunityService/wiki/%E2%9C%85-Termo-de-Abertura-do-Projeto)
 
 ✅ Sprints
 * Sprint 0
