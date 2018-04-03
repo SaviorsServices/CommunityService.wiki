@@ -1,9 +1,13 @@
-# Comunity Service
+# Community Service
+
+Projeto voltado para ajuda comunitária, apresenta pontos de doações e atendimentos gratuitos.
+
+Este repositório contém todos os artefatos desenvolvidos para a disciplina de Desenvolvimento de Software da Universidade de Brasília. Para mais informações, visite a [Wiki](https://github.com/SaviorsServices/CommunityService/wiki).
 
 ## Equipe de Desenvolvimento
 
-|Membro|Matrícula|GitHub|
-|---------|---------|---------------|
+| Membro | Matrícula | GitHub |
+|--|--|--|
 |Amanda Bezerra||[amandabezerra](https://github.com/amandabezerra)
 |Eduardo Júnio Veloso Rodrigues|14/0168192|[Eduardojvr](https://github.com/Eduardojvr)
 |Thiago Ribeiro||[thiagorpereira](https://github.com/thiagorpereira)
