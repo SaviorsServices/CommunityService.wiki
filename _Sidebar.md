@@ -1,37 +1,40 @@
+# Community Service
+
 ![Imgur](https://i.imgur.com/jWNuuXP.png)
---------------------
 
-✅ Documentação
-- [Requisitos]()
-- [Termo de abertura do projeto](https://github.com/SaviorsServices/ComunityService/wiki/%E2%9C%85-Termo-de-Abertura-do-Projeto)
+#### Home
 
-✅ Sprints
+* [Home](https://github.com/SaviorsServices/CommunityService/wiki)
+
+#### Documentação
+
+* [Termo de abertura do projeto](https://github.com/SaviorsServices/CommunityService/wiki/Termo-de-Abertura-do-Projeto)
+* Requisitos
+
+#### Sprints
+
 * Sprint 0
-   - [Resultados]()
+   * Resultados
 
 * Sprint 1
-   - [Planejamento]()
-   - [Resultados]()
+   * Planejamento
+   * Resultados
 
 * Sprint 2
-   - [Planejamento]()
-   - [Resultados]()
+   * Planejamento
+   * Resultados
 
 
 * Sprint 3
-   - [Planejamento]()
-   - [Resultados]()
+   * Planejamento
+   * Resultados
 
 
 * Sprint 4
-   - [Planejamento]()
-   - [Resultados]()
+   * Planejamento
+   * Resultados
 
 
 * Sprint 5
-   - [Planejamento]()
-   - [Resultados]()
-
-
-
-
+   * Planejamento
+   * Resultados
