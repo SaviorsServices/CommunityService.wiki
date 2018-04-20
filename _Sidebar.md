@@ -41,4 +41,4 @@
 
 #### Gerenciamento de Projeto
 
-* [Guia de Politicas e Contribuições]()
+* [Guia de Politicas e Contribuições](https://github.com/SaviorsServices/CommunityService/wiki/Guia-De-Politica-De-Contribuic%C3%B5es)
