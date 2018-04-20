@@ -38,3 +38,7 @@
 * Sprint 5
    * Planejamento
    * Resultados
+
+#### Gerenciamento de Projeto
+
+* [Guia de Politicas e Contribuições]()
