@@ -9,35 +9,20 @@
 #### Documentação
 
 * [Termo de abertura do projeto](https://github.com/SaviorsServices/CommunityService/wiki/Termo-de-Abertura-do-Projeto)
-* Requisitos
+* [Requisitos](https://github.com/SaviorsServices/CommunityService/issues)
 
 #### Sprints
 
-* Sprint 0
-   * Resultados
-
 * Sprint 1
    * Planejamento
-   * Resultados
+   * Resultado
+
+
 
 * Sprint 2
    * Planejamento
    * Resultados
 
-
-* Sprint 3
-   * Planejamento
-   * Resultados
-
-
-* Sprint 4
-   * Planejamento
-   * Resultados
-
-
-* Sprint 5
-   * Planejamento
-   * Resultados
 
 #### Gerenciamento de Projeto
 
