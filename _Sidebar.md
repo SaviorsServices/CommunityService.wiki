@@ -14,7 +14,7 @@
 #### Sprints
 
 * Sprint 1
-   * [Planejamento](https://github.com/SaviorsServices/CommunityService/wiki/Sprint-0---Planejamento)
+   * [Planejamento](https://github.com/SaviorsServices/CommunityService/wiki/%E2%9C%85-Sprint-1---Planejamento)
    * Resultado
 
 
