@@ -14,4 +14,4 @@ Este repositório contém todos os artefatos desenvolvidos para a disciplina de 
 |Ulysses Bernard||[ulyssesBML](https://github.com/ulyssesBML)
 |Vinícius Cantuária|14/0165169|[cantuariavc](https://github.com/cantuariavc)
 |Weyler Almeida||[WeylerAlmeida](https://github.com/WeylerAlmeida)
-|Ysanne Ravena da Costa Macêdo||[](https://github.com/)
+|Ysanne Ravena da Costa Macêdo||[yravenac](https://github.com/yravenac)
