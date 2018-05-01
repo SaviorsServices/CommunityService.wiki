@@ -11,6 +11,8 @@
 * [Termo de abertura do projeto](https://github.com/SaviorsServices/CommunityService/wiki/Termo-de-Abertura-do-Projeto)
 * [Requisitos](https://github.com/SaviorsServices/CommunityService/issues)
 
+* [Modelo de Dados](https://github.com/SaviorsServices/CommunityService/wiki/Modelo-de-dados)
+
 #### Sprints
 
 * Sprint 1
