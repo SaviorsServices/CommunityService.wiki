@@ -8,7 +8,7 @@ Pelo fato do framework django ter uma persistência embutida Mapeamento objeto-r
 Portanto o documento para ser feito o modelo de dados adotado foi o diagrama de classe utilizando o padrão do UML.
 
 ## 2 Diagrama de Classe
-![diagrama_de_classe.png]()
+![diagrama_de_classe.png](https://raw.githubusercontent.com/wiki/SaviorsServices/CommunityService/images/diagrama_de_classe.png)
 
 ### 2.1 Descrição das classes e atributos
 
