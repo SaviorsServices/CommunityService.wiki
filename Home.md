@@ -1,6 +1,6 @@
 # Community Service
 
-Projeto voltado para ajuda comunitária, apresenta pontos de doações e atendimentos gratuitos.
+Projeto voltado para ajuda comunitária, apresenta pontos de atendimentos gratuitos.
 
 Este repositório contém todos os artefatos desenvolvidos para a disciplina de Desenvolvimento de Software da Universidade de Brasília. Para mais informações, visite a [Wiki](https://github.com/SaviorsServices/CommunityService/wiki).
 
