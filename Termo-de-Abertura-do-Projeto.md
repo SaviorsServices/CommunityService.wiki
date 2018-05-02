@@ -26,7 +26,7 @@ Esse documento possui o objetivo de apresentar as características iniciais do p
 
 ## 2. Descrição do Projeto
 
-O __Community Service__, tem como objetivo divulgar ações comunitárias como doações e atendimentos  entre outros serviços prestados gratuitamente às comunidades carentes.
+O __Community Service__, tem como objetivo divulgar ações comunitárias como atendimentos  entre outros serviços prestados gratuitamente às comunidades carentes.
 
 ## 3. Objetivos do Projeto
 
@@ -59,13 +59,13 @@ O desenvolvimento do projeto será marcado por pontos de controles e entrega fin
 ### Equipe de Desenvolvimento
 | Membro |Papel |
 |--|--|
-| Amanda Bezerra ||
-| Eduardo Júnio Veloso Rodrigues | DevOps|
-| Thiago Ribeiro ||
-| Ulysses Bernardes | Scrum Master |
-| Vinícius Cantuária ||
-| Weyler Almeida ||
-| Ysanne Ravena da Costa Macêdo ||
+| Amanda Bezerra |desenvolvedor e DevOps|
+| Eduardo Júnio Veloso Rodrigues | desenvolvedor e DevOps|
+| Thiago Ribeiro |desenvolvedor|
+| Ulysses Bernardes | Scrum Master e desenvolvedor |
+| Vinícius Cantuária |desenvolvedor|
+| Weyler Almeida |desenvolvedor|
+| Ysanne Ravena da Costa Macêdo |desenvolvedor|
 
 
 ## 8. Requisitos para a aprovação do projeto
