@@ -13,6 +13,8 @@
 
 * [Modelo de Dados](https://github.com/SaviorsServices/CommunityService/wiki/Modelo-de-dados)
 
+* [Equipe de desenvolvimento](https://github.com/SaviorsServices/CommunityService/wiki/Membros-do-projeto)
+
 #### ✅ Sprints
 
 * Sprint 1
