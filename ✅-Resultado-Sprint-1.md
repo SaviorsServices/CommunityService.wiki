@@ -1,7 +1,7 @@
 ## Sumário
 
 1. [Informações básicas](#1---informações-básicas)
-1. [Histórias planejadas](#2---histórias-planejadas)
+1. [Histórias planejadas](#2---histórias)
 
 
 ## 1 - Informações básicas
