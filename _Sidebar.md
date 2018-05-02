@@ -9,7 +9,7 @@
 #### Documentação
 
 * [Termo de abertura do projeto](https://github.com/SaviorsServices/CommunityService/wiki/Termo-de-Abertura-do-Projeto)
-* [Requisitos](https://github.com/SaviorsServices/CommunityService/issues)
+* [Requisitos](https://github.com/SaviorsServices/CommunityService/wiki/%E2%9C%85-Documento-de-Requisitos)
 
 * [Modelo de Dados](https://github.com/SaviorsServices/CommunityService/wiki/Modelo-de-dados)
 
