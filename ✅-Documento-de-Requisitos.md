@@ -17,7 +17,7 @@ O documento serve como um guia no desenvolvimento, ajudando na identificação d
 
 ### 2.1 Caso de uso geral
 
-<p><a href="image" target="_blank"><img width="500"src="https://github.com/SaviorsServices/CommunityService/blob/master/docs/imagens/caso_uso.jpg"></a></p>
+<p><a href="https://github.com/SaviorsServices/CommunityService/blob/master/docs/imagens/caso_uso.jpg" target="_blank"><img width="500"src="https://github.com/SaviorsServices/CommunityService/blob/master/docs/imagens/caso_uso.jpg"></a></p>
 
 ## 3. Requisitos não funcionais
 
