@@ -13,7 +13,7 @@
 |**Data de término**|28/04/2018|
 |**Duração**|3 semanas|
 |**Pontos planejados**|44|
-|**Ponto realizados**|31|
+|**Ponto realizados**|44|
 
 ## 2 - Histórias 
 
