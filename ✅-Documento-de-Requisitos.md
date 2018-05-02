@@ -4,7 +4,7 @@
 
 ## 1. Introdução
 
-O documento serve como um guia no desenvolvimento, ajudando na identificação das necessidades do projeto bem como suas restrições.
+<p align="justify">Este documento serve como um guia no desenvolvimento, ajudando na identificação das necessidades do projeto bem como suas restrições. O projeto pode apresentar variações e mudanças de requisitos, dessa forma, este documento poderá passar por modificações até a entrega final do projeto.</p>
 
 ## 2. Requisitos funcionais
 
