@@ -24,6 +24,6 @@
 |[#4](https://github.com/SaviorsServices/CommunityService/issues/4)|Integração continua|5|Eduardo Júnio e Amanda Bezerra|Aceito|
 |[#3](https://github.com/SaviorsServices/CommunityService/issues/3)| Configurar Ambiente docker|5|Eduardo Júnio|Aceito|
 |[#1](https://github.com/SaviorsServices/CommunityService/issues/1)|Termo de abertura do projeto|2|Eduardo Júnio|Aceito|
-|[#5](https://github.com/SaviorsServices/CommunityService/issues/5)|Cadastro de Usuario|13|Amanda Bezerra|Dívida|
+|[#5](https://github.com/SaviorsServices/CommunityService/issues/5)|Cadastro de Usuario|13|Amanda Bezerra|Aceito|
 |[#19](https://github.com/SaviorsServices/CommunityService/issues/19)| Documento de Requisitos|3| Eduardo Júnio e Ysanne Ravena|Aceito|
 |[#18](https://github.com/SaviorsServices/CommunityService/issues/18)| Diagrama de classes|3|Ulysses|Aceito|
