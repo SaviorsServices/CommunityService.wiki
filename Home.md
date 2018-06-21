@@ -96,32 +96,6 @@ Espere até que todos os serviços estejam disponíveis, acesse a página inicia
    
 [https://comunityservice.herokuapp.com/](https://comunityservice.herokuapp.com/)
 
-## ℹ️ Testes
-
-Para conferir a cobertura de testes, siga os passos abaixo:
-
-__1º No terminal digite:__
-```Terminal
-  coverage run -m django test --settings=tests.settings 
-```
-Isso fará com que os testes sejam executados.
-
-obs: Para funcionar, é necessário estar na raiz do projeto.
-
-__2º No terminal digite:__
-```Terminal
-  coverage report
-```
-Esse comando irá gerar um relatório contendo as porcentagens da cobertura de testes em cada módulo e a cobertura total.
-
-Obs: Para funcionar, é necessário ter realizado o passo anterior.
-
-__3º No terminal digite (opcional):__
-```Terminal
-  coverage html
-```
-Esse comando irá gerar uma pasta contendo um arquivo html(index.html) que apresenta a cobertura de testes.  <br>
-
 ## 👤 Equipe de Desenvolvimento
 
 <a href='https://github.com/SaviorsServices/CommunityService/blob/master/images/equipe/eduardo'><img width="130" src='https://github.com/SaviorsServices/CommunityService/blob/master/images/equipe/eduardo' alt='python' /></a>
