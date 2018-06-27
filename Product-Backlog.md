@@ -14,9 +14,9 @@
 | [US04](https://github.com/SaviorsServices/CommunityService/issues/8) | usuário | cadastrar um serviço | os interessados possam ter acesso às informações do serviço | Must | Done |
 | [US05](https://github.com/SaviorsServices/CommunityService/issues/9) | usuário | poder deletar um estabelecimento que eu mesmo cadastrei | retirá-lo da lista de serviços do sistema | Must | Done |
 | [US06](https://github.com/SaviorsServices/CommunityService/issues/10) | usuário | alterar as informações de um estabelecimento que eu mesmo cadastrei | manter as informações do estabelecimento atualizadas | Must | Done |
-| [US07](https://github.com/SaviorsServices/CommunityService/issues/11) | usuário | adicionar comentários a um estabelecimento | informar os demais usuários minha opinião sobre o estabelecimento | Should | To do |
+| [US07](https://github.com/SaviorsServices/CommunityService/issues/11) | usuário | adicionar comentários a um estabelecimento | informar os demais usuários minha opinião sobre o estabelecimento | Should | Done |
 | [US08](https://github.com/SaviorsServices/CommunityService/issues/12) | usuário | visualizar os detalhes do estabelecimento | obter mais informações sobre o mesmo | Must | Done |
 | [US09](https://github.com/SaviorsServices/CommunityService/issues/13) | usuário | visualizar seção de informações sobre o sistema | encontrar mais detalhes sobre o mesmo | Must | Done |
-| [US10](https://github.com/SaviorsServices/CommunityService/issues/14) | usuário | realizar pesquisa filtrando os tipos de serviço | encontrar mais rápido o serviço que quero | Should | To do |
-| [US11](https://github.com/SaviorsServices/CommunityService/issues/23) | usuário | visualizar serviços disponíveis por categoria | encontrar mais rápido o serviço que quero | Should | To do |
-| [US12(https://github.com/SaviorsServices/CommunityService/issues/31)] | usuário | visualizar o perfil de um serviço | possa ter mais informações a respeito de um serviço de meu interesse | Should | Done |
+| [US10](https://github.com/SaviorsServices/CommunityService/issues/14) | usuário | realizar pesquisa filtrando os tipos de serviço | encontrar mais rápido o serviço que quero | Should | Done |
+| [US11](https://github.com/SaviorsServices/CommunityService/issues/23) | usuário | visualizar serviços disponíveis por categoria | encontrar mais rápido o serviço que quero | Should | Done |
+| [US12](https://github.com/SaviorsServices/CommunityService/issues/31) | usuário | visualizar o perfil de um serviço | possa ter mais informações a respeito de um serviço de meu interesse | Should | Done |
