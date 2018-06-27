@@ -34,3 +34,4 @@
 + [US07 - Comentar serviço](https://github.com/SaviorsServices/CommunityService/issues/11)
 + [US10 - Realizar pesquisa de serviços](https://github.com/SaviorsServices/CommunityService/issues/14)
 + [US12 - Criar perfil de serviço](https://github.com/SaviorsServices/CommunityService/issues/31)
++ [US14 - Criar Serviço Voluntário](https://github.com/SaviorsServices/CommunityService/issues/38)
