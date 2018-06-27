@@ -20,5 +20,5 @@
 | [US10](https://github.com/SaviorsServices/CommunityService/issues/14) | usuário | realizar pesquisa filtrando os tipos de serviço | encontrar mais rápido o serviço que quero | Should | Done |
 | [US11](https://github.com/SaviorsServices/CommunityService/issues/23) | usuário | visualizar serviços disponíveis por categoria | encontrar mais rápido o serviço que quero | Should | Done |
 | [US12](https://github.com/SaviorsServices/CommunityService/issues/31) | usuário | visualizar o perfil de um serviço | possa ter mais informações a respeito de um serviço de meu interesse | Should | Done |
-| [US13](https://github.com/SaviorsServices/CommunityService/issues/31) | usuário | Visualizar serviços por categorias | possa ter mais informações a respeito de um serviço de meu interesse | Should | Done |
-| [US14](https://github.com/SaviorsServices/CommunityService/issues/31) | usuário | Criar Serviço Voluntário | possa ter mais informações a respeito de um serviço de meu interesse | Should | Done |
+| [US13](https://github.com/SaviorsServices/CommunityService/issues/31) | usuário | Visualizar serviços por categorias | possa listar os serviços pela categoria desejada | Should | Done |
+| [US14](https://github.com/SaviorsServices/CommunityService/issues/31) | usuário | Criar Serviço Voluntário | possa se voluntariar para a realização de serviços | Should | Done |
