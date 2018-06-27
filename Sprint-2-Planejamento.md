@@ -18,15 +18,15 @@
 
 ## 2 - Papéis
 
-|Papel|Nome|
-|:---:|:--:|:--:|
-|DevOps e desenvolvedor| Eduardo |
-|Scrum e desenvolvedor|Ulysses|
-|PO e desenvolvedor| Thiago|
-|Desenvolvedor| Weyler|
-|Desenvolvedor| Amanda|
-|Desenvolvedor|Vinicius|
-|Desenvolvedor|Ravena|
+| Papel | Nome |
+|:---:|:--:|
+| DevOps e desenvolvedor| Eduardo |
+| Scrum e desenvolvedor| Ulysses |
+| PO e desenvolvedor| Thiago |
+| Desenvolvedor| Weyler |
+| Desenvolvedor| Amanda |
+| Desenvolvedor|Vinicius |
+| Desenvolvedor | Ravena | 
 
 ## 3 - Histórias planejadas
 
