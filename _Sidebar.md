@@ -30,19 +30,19 @@
 
 * Sprint 2
    * [Planejamento](https://github.com/SaviorsServices/CommunityService/wiki/Sprint-2-Planejamento)
-   * [Resultados]
+   * [Resultado](-)
 
 
 
 * Sprint 3
   * [Planejamento](https://github.com/SaviorsServices/CommunityService/wiki/Sprint-3-Planejamento)
-  * [Resultados]
+  * [Resultado](-)
 
 
 
 * Sprint 4
    * [Planejamento](https://github.com/SaviorsServices/CommunityService/wiki/Sprint-4-Planejamento)
-   * [Resultados]
+   * [Resultado](-)
 
 
 #### ✅ Gerenciamento de Projeto
