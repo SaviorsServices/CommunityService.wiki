@@ -32,7 +32,7 @@
 
 |ID|História|Pontos|Responsáveis|
 |:-:|:-----:|:----:|:----------:|
-| [US07](https://github.com/SaviorsServices/CommunityService/issues/11) | Comentar serviço | 13 | - |
+| [US07](https://github.com/SaviorsServices/CommunityService/issues/11) | Comentar serviço | 13 | Ulysses |
 | [US10](https://github.com/SaviorsServices/CommunityService/issues/14) | Realizar pesquisa de serviços | 13 | Thiago e Weyler |
 | [US12](https://github.com/SaviorsServices/CommunityService/issues/31) | Criar perfil de serviço | 8 | Eduardo |
 | [TS07](https://github.com/SaviorsServices/CommunityService/issues/24) | Mecanismo de envio de emails | 5 | Eduardo |
